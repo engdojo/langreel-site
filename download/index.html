@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Download LangReel</title>
+  <link rel="icon" href="/assets/app-icon.png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; background: #fff9f2; color: #272321; font-family: system-ui, sans-serif; }
+    main { width: min(100%, 24rem); text-align: center; }
+    img { border-radius: 20%; }
+    h1 { font-size: clamp(2rem, 7vw, 2.8rem); margin: 1rem 0 .5rem; }
+    p { margin: 0 0 1.5rem; line-height: 1.5; }
+    a { display: block; border-radius: 14px; padding: 1rem; background: #292522; color: white; font-weight: 700; text-decoration: none; margin: .7rem 0; }
+    a:focus-visible { outline: 3px solid #ae4d09; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <img src="/assets/app-icon.png" alt="" width="76" height="76">
+    <h1>LangReel</h1>
+    <p>Choose your app store.<br><span lang="ja">お使いのストアを選んでください。</span></p>
+    <a id="ios" href="https://apps.apple.com/app/id6782522465">App Store</a>
+    <a id="android" href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
+  </main>
+  <script>
+    const ua = navigator.userAgent;
+    const tag = new URLSearchParams(location.search).get('source');
+    const source = ['ig_app', 'ig_jp'].includes(tag) ? tag : null;
+    // Local event hooks only. A navigation attempt does not confirm an install.
+    function signal(action, destination) {
+      window.dispatchEvent(new CustomEvent('langreel:download', { detail: { action, source, destination } }));
+    }
+    signal('visit', null);
+    for (const link of document.querySelectorAll('main a')) {
+      link.addEventListener('click', () => signal('fallback_tap', link.id));
+    }
+    let destination;
+    if (/Android/i.test(ua)) destination = 'android';
+    else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) destination = 'ios';
+    else if (!/Mobile|Tablet|Bot|Crawler|Spider/i.test(ua) && /Windows NT|Macintosh|X11.*Linux|CrOS/.test(ua)) destination = 'desktop';
+    if (destination) {
+      signal('redirect_attempt', destination);
+      location.replace(destination === 'desktop' ? 'https://langreel.com/' : document.getElementById(destination).href);
+    }
+  </script>
+</body>
+</html>
