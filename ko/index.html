@@ -34,146 +34,66 @@
       </a>
       <nav class="nav-links" aria-label="주요 내비게이션">
         <a href="#how">사용 방법</a>
-        <a href="#features">특징</a>
-        <a href="#inside">앱 화면</a>
         <a href="./support.html">지원</a>
       </nav><details class="lang-menu"><summary aria-label="Language"><span lang="ko">한국어</span></summary><div><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div></details>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero" aria-labelledby="demo-title">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="m001">WATCH · ANSWER · REMEMBER</p>
-          <h1 data-i18n="m000">영상으로 배우는 언어,<br /><span>더 자연스럽게.</span></h1>
-          <div class="actions">
-            <a class="button appstore" href="https://apps.apple.com/app/id6782522465" target="_blank" rel="noopener">
-              <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-              <span><small>Download on the</small>App Store</span>
-            </a>
-            <a class="button appstore" href="https://play.google.com/store/apps/details?id=com.langreel.app" target="_blank" rel="noopener">
-              <svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-88.2-51.1-65.5 65.6 65.5 65.5 90-51.1c26.9-21.3 26.9-56.6-1.8-28.9zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-              <span><small data-i18n="m071">다운로드</small>Google Play</span>
-            </a>
-            <a class="button appstore" href="https://www.instagram.com/langreel.app/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg>
-              <span><small data-i18n="m072">팔로우하기</small>Instagram</span>
-            </a>
-          </div>
-          <p class="lead" data-i18n="m002">4초짜리 영상을 보고 바로 답하세요. LangReel에서는 매일 실제로 쓰는 표현이 “봤다, 들었다”에서 끝나지 않고 내 말이 됩니다.</p>
-          <div class="hero-points" aria-label="주요 특징">
-            <span data-i18n="m004">✓ 한 번에 몇 분이면 충분</span>
-            <span data-i18n="m005">✓ 학습 언어 5개, 설명 언어 13개</span>
-            <span data-i18n="m006">✓ 초급부터 고급까지</span>
-          </div>
+          <h1 id="demo-title" data-i18n="m000">짧은 영상으로 배우는 <span>일상 표현</span></h1>
+          <p class="lead" data-i18n="m002">카페 영상을 보고 장면에 어울리는 영어 표현을 골라 보세요.</p>
         </div>
-
-        <div class="hero-visual" aria-label="LangReel 앱 미리보기">
-          <div class="sun"></div>
-          <img class="hero-landmark" src="../assets/landmark.png" alt="" />
-          <div class="phone hero-phone">
-            <div class="phone-screen reel-demo">
-              <img src="../assets/order-coffee.jpg" alt="카페에서 주문하는 장면" />
-              <div class="reel-shade"></div>
-              <div class="reel-top"><span>1 / 12</span><span>6</span></div>
-              <div class="quiz-card">
-                <p data-i18n="m007">What is she doing?</p>
-                <strong data-i18n="m008">커피를 주문하다</strong>
-                <button data-i18n="m009">Order coffee</button>
-                <button data-i18n="m010">Make coffee</button>
-                <button data-i18n="m011">Drink coffee</button>
+        <div class="lesson-demo" id="cafe-lesson">
+          <div class="lesson-scene">
+            <img src="../assets/order-coffee.jpg" width="360" height="627" alt="카페 카운터에서 손님이 음료를 가리키는 장면" />
+            <video hidden muted playsinline controls preload="none" src="../assets/cafe-lesson.mp4" aria-label="카페 카운터에서 손님이 음료를 가리키는 장면"></video>
+            <button class="lesson-start" type="button" hidden><span aria-hidden="true">▶</span> <span data-i18n="demoStart">한 문제 풀어 보기</span></button>
+          </div>
+          <button type="button" class="lesson-skip" data-i18n="demoShowChoices" hidden>선택지 보기</button>
+          <div class="lesson-panel" hidden>
+            <div class="lesson-question">
+              <h2 tabindex="-1" data-i18n="m007">어떤 표현이 어울릴까요?</h2>
+              <div class="lesson-choices" dir="ltr">
+                <button type="button" data-i18n="m010">Make coffee</button>
+                <button type="button" data-correct data-i18n="m009">Order a coffee</button>
+                <button type="button" data-i18n="m011">Drink coffee</button>
               </div>
             </div>
+            <div class="lesson-result" hidden>
+              <h2 tabindex="-1"><span data-response="correct" hidden data-i18n="demoYes">정답이에요!</span><span data-response="incorrect" hidden data-i18n="demoNo">이 장면에서는 이렇게 말해요.</span></h2>
+              <strong class="lesson-answer" dir="ltr" data-i18n="m009">Order a coffee</strong>
+              <p class="lesson-meaning" data-i18n="m008">커피를 주문하다</p>
+              <h3 data-i18n="demoNext">앱에서 다음 문제 풀기</h3>
+              <div class="lesson-stores">
+                <a data-store="ios" href="https://apps.apple.com/app/id6782522465">App Store</a>
+                <a data-store="android" href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
+              </div>
+              <button type="button" class="lesson-retry" data-i18n="demoAgain">다시 풀어 보기</button>
+            </div>
           </div>
-          <img class="hero-mascot" src="../assets/koto.png" alt="LangReel 마스코트 Koto" />
-          <div class="floating-chip chip-one" data-i18n="m070">🔥 7일 연속</div>
-          <div class="floating-chip chip-two">+15 XP</div>
+        </div>
+        <div class="hero-stores">
+          <a href="https://apps.apple.com/app/id6782522465">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
         </div>
       </section>
 
-      <section class="steps section" id="how" aria-labelledby="how-title">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="m012">HOW IT WORKS</p>
-          <h2 id="how-title" data-i18n="m013">보고. 답하고. 남기고.</h2>
-          <p data-i18n="m014">짧으니까 망설임 없이 시작하고, 떠올리니까 기억에 남습니다.</p>
+      <section class="section first-lesson" id="how" aria-labelledby="how-title">
+        <div class="guide-copy" id="inside">
+          <h2 id="how-title" data-i18n="guideTitle">첫 레슨 시작하기</h2>
+          <ol class="lesson-guide">
+            <li><h3 data-i18n="guideSetup">언어와 레벨 고르기</h3><p data-i18n="guideSetupText">설명을 읽을 언어와 배우고 싶은 언어를 고른 뒤, 나에게 맞는 레벨을 선택하세요.</p></li>
+            <li id="features"><h3 data-i18n="guidePractice">표현이나 단어 연습하기</h3><p data-i18n="guidePracticeText">홈에서 코스를 고르세요. 표현 코스에서는 영상을 보고 퀴즈를 풀고, 단어 코스에서는 그림으로 단어를 익혀요.</p></li>
+            <li><h3 data-i18n="guideReview">기억하고 싶은 표현 저장하기</h3><p data-i18n="guideReviewText">복습 화면에서 저장한 표현과 단어를 다시 연습할 수 있어요.</p></li>
+          </ol>
         </div>
-        <div class="step-grid">
-          <article class="step-card">
-            <span class="step-number">01</span>
-            <div class="step-media"><img src="../assets/wash-dishes.jpg" alt="설거지하는 짧은 영상" loading="lazy" /></div>
-            <h3 data-i18n="m015">짧은 영상 보기</h3>
-            <p data-i18n="m016">일상 동작을 4초 반복 영상으로. 뜻은 화면에서 바로 잡힙니다.</p>
-          </article>
-          <article class="step-card featured">
-            <span class="step-number">02</span>
-            <div class="mini-quiz" aria-hidden="true">
-              <span data-i18n="m017">4초 남음</span>
-              <strong data-i18n="m018">“지하철을 타다”는?</strong>
-              <i data-i18n="m019">Take the subway</i>
-              <i data-i18n="m020">Wait for the subway</i>
-              <i data-i18n="m021">Leave the subway</i>
-            </div>
-            <h3 data-i18n="m022">바로 답하기</h3>
-            <p data-i18n="m023">객관식과 단어 배열 퀴즈로, 방금 본 표현을 그 자리에서 떠올립니다.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-number">03</span>
-            <div class="explain-card" aria-hidden="true">
-              <span data-i18n="m024">✓ CORRECT!</span>
-              <strong data-i18n="m025">take the subway</strong>
-              <em data-i18n="m026">지하철을 타다</em>
-              <p data-i18n="m027">She takes the subway to work.</p>
-            </div>
-            <h3 data-i18n="m028">뜻 이해하기</h3>
-            <p data-i18n="m029">정답과 뜻, 예문을 확인하세요. 마음에 드는 표현은 저장해 두고 나중에 복습할 수 있습니다.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="feature-band section" id="features" aria-labelledby="features-title">
-        <div class="section-heading left">
-          <p class="eyebrow" data-i18n="m030">BUILT FOR REAL PROGRESS</p>
-          <h2 id="features-title" data-i18n="m031">매일 이어가고 싶어지는<br />단순한 학습 방식.</h2>
-        </div>
-        <div class="feature-list">
-          <article><span>▶</span><div><h3 data-i18n="m032">영상에서 뜻을 잡다</h3><p data-i18n="m033">번역에 기대기보다 장면과 동작을 보며 자연스럽게 이해합니다.</p></div></article>
-          <article><span>⌁</span><div><h3 data-i18n="m034">내 수준에서 나아가기</h3><p data-i18n="m035">초급·중급·고급 학습 경로. 주제별로 한 걸음씩 올라갑니다.</p></div></article>
-          <article><span>◎</span><div><h3 data-i18n="m036">습관이 되는 재미</h3><p data-i18n="m037">XP, 연속 학습, 일일 목표로 작은 성취가 매일 쌓입니다.</p></div></article>
-          <article><span>♡</span><div><h3 data-i18n="m038">저장하고, 잊기 전에 복습</h3><p data-i18n="m039">기억하고 싶은 표현을 한 번의 탭으로 저장하고, 자꾸 놓치는 표현만 모아 다시 봅니다.</p></div></article>
-        </div>
-      </section>
-
-      <section class="inside section" id="inside" aria-labelledby="inside-title">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="m040">INSIDE THE APP</p>
-          <h2 id="inside-title" data-i18n="m041">다음 한 걸음을, 내 속도로.</h2>
-          <p data-i18n="m042">학습 경로에서 오늘의 주제를 고르고, 영상 퀴즈를 풀고, 쌓이는 기록을 확인하세요.</p>
-        </div>
-        <div class="screens">
-          <figure>
-            <div class="phone screen-phone"><img src="../assets/shot-path.png" alt="주제가 나열된 LangReel 학습 경로" loading="lazy" /></div>
-            <figcaption><strong data-i18n="m066">학습 경로 따라가기</strong><span data-i18n="m067">주제별로 조금씩 향상</span></figcaption>
-          </figure>
-          <figure class="screens-main">
-            <div class="phone screen-phone"><img src="../assets/shot-quiz.png" alt="LangReel에서 어순 퀴즈에 답하는 화면" loading="lazy" /></div>
-            <figcaption><strong data-i18n="m073">퀴즈에 답하기</strong><span data-i18n="m074">영상을 본 직후에 어순을 맞춰 보세요</span></figcaption>
-          </figure>
-          <figure>
-            <div class="phone screen-phone mock-review">
-              <div class="review-head"><small data-i18n="m043">REVIEW</small><strong data-i18n="m044">저장한 표현</strong><span data-i18n="m045">48개 표현</span></div>
-              <div class="review-item"><b data-i18n="m046">order coffee</b><span data-i18n="m047">커피를 주문하다</span><i>▶</i></div>
-              <div class="review-item"><b data-i18n="m048">take the subway</b><span data-i18n="m049">지하철을 타다</span><i>▶</i></div>
-              <div class="review-item"><b data-i18n="m050">wash the dishes</b><span data-i18n="m051">설거지를 하다</span><i>▶</i></div>
-              <div class="review-streak">🔥 <strong>7</strong><span data-i18n="m052">일 연속</span></div>
-            </div>
-            <figcaption><strong data-i18n="m068">나중에 복습</strong><span data-i18n="m069">저장해 둔 표현을 몇 번이든 다시</span></figcaption>
-          </figure>
-        </div>
+        <div class="guide-path"><img src="../assets/shot-path.png" alt="주제가 나열된 LangReel 학습 경로" loading="lazy" /></div>
       </section>
 
       <section class="languages section">
         <div>
-          <p class="eyebrow" data-i18n="m053">LEARN YOUR WAY</p>
-          <h2 data-i18n="m054">5개 학습 언어를,<br />하나의 앱에서.</h2>
+          <h2 data-i18n="guideLanguages">배울 수 있는 언어</h2>
         </div>
         <div class="language-grid" aria-label="학습할 수 있는 언어">
           <span>🇺🇸<b>English</b></span>
@@ -182,15 +102,13 @@
           <span>🇰🇷<b>한국어</b></span>
           <span>🇪🇸<b>Español</b></span>
         </div>
-        <p data-i18n="m055">표시 언어: 한국어, English, 日本語, Français, Español, 简体中文, العربية, Português (Brasil)</p>
+
       </section>
 
 
-      <section class="cta section">
+      <section class="cta section" id="download">
         <img src="../assets/koto.png" alt="" loading="lazy" />
-        <p class="eyebrow" data-i18n="m061">READY WHEN YOU ARE</p>
-        <h2 data-i18n="m062">오늘의 4초가<br />내일의 말이 됩니다.</h2>
-        <p data-i18n="m063">LangReel과 함께, 보는 것에서 말하는 것으로.</p>
+        <h2 data-i18n="demoDownload">앱 다운로드</h2>
         <div class="actions cta-actions">
           <a class="button appstore" href="https://apps.apple.com/app/id6782522465" target="_blank" rel="noopener">
             <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
@@ -213,6 +131,7 @@
           <a href="./terms.html">이용약관</a>
           <a href="./account-deletion.html">계정 삭제</a>
           <a href="mailto:engdojo0306@gmail.com">문의하기</a>
+          <a href="https://www.instagram.com/langreel.app/">Instagram</a>
         </nav><div class="lang-toggle" role="group" aria-label="Language"><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><span class="active" lang="ko">한국어</span><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div>
       </div>
       <p class="footer-copy">© <span id="year">2026</span> Engdojo. All rights reserved.</p>

@@ -34,146 +34,66 @@
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#how">Cómo funciona</a>
-        <a href="#features">Características</a>
-        <a href="#inside">Dentro de la app</a>
         <a href="./support.html">Soporte</a>
       </nav><details class="lang-menu"><summary aria-label="Language"><span lang="es">Español</span></summary><div><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div></details>
     </header>
 
     <main>
-      <section class="hero">
+      <section class="hero" aria-labelledby="demo-title">
         <div class="hero-copy">
-          <p class="eyebrow" data-i18n="m001">WATCH · ANSWER · REMEMBER</p>
-          <h1 data-i18n="m000">Aprende un idioma<br /><span>de forma natural.</span></h1>
-          <div class="actions">
-            <a class="button appstore" href="https://apps.apple.com/app/id6782522465" target="_blank" rel="noopener">
-              <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-              <span><small>Download on the</small>App Store</span>
-            </a>
-            <a class="button appstore" href="https://play.google.com/store/apps/details?id=com.langreel.app" target="_blank" rel="noopener">
-              <svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-88.2-51.1-65.5 65.6 65.5 65.5 90-51.1c26.9-21.3 26.9-56.6-1.8-28.9zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-              <span><small data-i18n="m071">Disponible en</small>Google Play</span>
-            </a>
-            <a class="button appstore" href="https://www.instagram.com/langreel.app/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5.5"/><circle cx="12" cy="12" r="4.6"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" stroke="none"/></svg>
-              <span><small data-i18n="m072">Síguenos en</small>Instagram</span>
-            </a>
-          </div>
-          <p class="lead" data-i18n="m002">Mira un clip de cuatro segundos y responde enseguida. Con LangReel, las frases que de verdad usas cada día no se quedan en «lo vi, lo oí»: pasan a ser tuyas.</p>
-          <div class="hero-points" aria-label="Puntos destacados">
-            <span data-i18n="m004">✓ Unos minutos por sesión</span>
-            <span data-i18n="m005">✓ 5 idiomas para aprender, explicaciones en 13</span>
-            <span data-i18n="m006">✓ De principiante a avanzado</span>
-          </div>
+          <h1 id="demo-title" data-i18n="m000">Aprende frases de uso diario <span>con vídeos cortos.</span></h1>
+          <p class="lead" data-i18n="m002">Mira la escena en la cafetería y elige la frase en inglés que describe lo que ves.</p>
         </div>
-
-        <div class="hero-visual" aria-label="Vista previa de la aplicación LangReel">
-          <div class="sun"></div>
-          <img class="hero-landmark" src="../assets/landmark.png" alt="" />
-          <div class="phone hero-phone">
-            <div class="phone-screen reel-demo">
-              <img src="../assets/order-coffee.jpg" alt="Pedir en una cafetería" />
-              <div class="reel-shade"></div>
-              <div class="reel-top"><span>1 / 12</span><span>6</span></div>
-              <div class="quiz-card">
-                <p data-i18n="m007">What is she doing?</p>
-                <strong data-i18n="m008">Pedir un café</strong>
-                <button data-i18n="m009">Order coffee</button>
-                <button data-i18n="m010">Make coffee</button>
-                <button data-i18n="m011">Drink coffee</button>
+        <div class="lesson-demo" id="cafe-lesson">
+          <div class="lesson-scene">
+            <img src="../assets/order-coffee.jpg" width="360" height="627" alt="Una clienta señala una bebida en la barra de una cafetería" />
+            <video hidden muted playsinline controls preload="none" src="../assets/cafe-lesson.mp4" aria-label="Una clienta señala una bebida en la barra de una cafetería"></video>
+            <button class="lesson-start" type="button" hidden><span aria-hidden="true">▶</span> <span data-i18n="demoStart">Probar una pregunta</span></button>
+          </div>
+          <button type="button" class="lesson-skip" data-i18n="demoShowChoices" hidden>Ver opciones</button>
+          <div class="lesson-panel" hidden>
+            <div class="lesson-question">
+              <h2 tabindex="-1" data-i18n="m007">¿Qué expresión describe la escena?</h2>
+              <div class="lesson-choices" dir="ltr">
+                <button type="button" data-i18n="m010">Make coffee</button>
+                <button type="button" data-correct data-i18n="m009">Order a coffee</button>
+                <button type="button" data-i18n="m011">Drink coffee</button>
               </div>
             </div>
+            <div class="lesson-result" hidden>
+              <h2 tabindex="-1"><span data-response="correct" hidden data-i18n="demoYes">¡Correcto!</span><span data-response="incorrect" hidden data-i18n="demoNo">Así se describe esta escena.</span></h2>
+              <strong class="lesson-answer" dir="ltr" data-i18n="m009">Order a coffee</strong>
+              <p class="lesson-meaning" data-i18n="m008">Pedir un café</p>
+              <h3 data-i18n="demoNext">Sigue practicando en la app</h3>
+              <div class="lesson-stores">
+                <a data-store="ios" href="https://apps.apple.com/app/id6782522465">App Store</a>
+                <a data-store="android" href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
+              </div>
+              <button type="button" class="lesson-retry" data-i18n="demoAgain">Volver a intentarlo</button>
+            </div>
           </div>
-          <img class="hero-mascot" src="../assets/koto.png" alt="Koto, la mascota de LangReel" />
-          <div class="floating-chip chip-one" data-i18n="m070">🔥 7 días seguidos</div>
-          <div class="floating-chip chip-two">+15 XP</div>
+        </div>
+        <div class="hero-stores">
+          <a href="https://apps.apple.com/app/id6782522465">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
         </div>
       </section>
 
-      <section class="steps section" id="how" aria-labelledby="how-title">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="m012">HOW IT WORKS</p>
-          <h2 id="how-title" data-i18n="m013">Mira. Responde. Recuerda.</h2>
-          <p data-i18n="m014">Lo bastante corto para empezar sin pensarlo. Lo bastante repetido para quedarse.</p>
+      <section class="section first-lesson" id="how" aria-labelledby="how-title">
+        <div class="guide-copy" id="inside">
+          <h2 id="how-title" data-i18n="guideTitle">Tu primera lección</h2>
+          <ol class="lesson-guide">
+            <li><h3 data-i18n="guideSetup">Elige tus idiomas y tu nivel</h3><p data-i18n="guideSetupText">Elige en qué idioma quieres leer las explicaciones, qué idioma quieres aprender y en qué nivel empezar.</p></li>
+            <li id="features"><h3 data-i18n="guidePractice">Practica frases o palabras</h3><p data-i18n="guidePracticeText">En Inicio, elige qué practicar. Con las frases, ves una escena y respondes una pregunta. Con el vocabulario, aprendes palabras con imágenes.</p></li>
+            <li><h3 data-i18n="guideReview">Guarda lo que quieras repasar</h3><p data-i18n="guideReviewText">En la sección de repaso puedes practicar las frases y palabras que hayas guardado.</p></li>
+          </ol>
         </div>
-        <div class="step-grid">
-          <article class="step-card">
-            <span class="step-number">01</span>
-            <div class="step-media"><img src="../assets/wash-dishes.jpg" alt="Un vídeo corto de alguien lavando los platos" loading="lazy" /></div>
-            <h3 data-i18n="m015">Mira un clip corto</h3>
-            <p data-i18n="m016">Acciones cotidianas en un bucle de cuatro segundos: el significado sale de lo que ves.</p>
-          </article>
-          <article class="step-card featured">
-            <span class="step-number">02</span>
-            <div class="mini-quiz" aria-hidden="true">
-              <span data-i18n="m017">quedan 4 s</span>
-              <strong data-i18n="m018">¿Cómo se dice «tomar el metro»?</strong>
-              <i data-i18n="m019">Take the subway</i>
-              <i data-i18n="m020">Wait for the subway</i>
-              <i data-i18n="m021">Leave the subway</i>
-            </div>
-            <h3 data-i18n="m022">Responde al momento</h3>
-            <p data-i18n="m023">Cuestionarios de opción múltiple y de ordenar palabras te hacen recordar la frase en el acto.</p>
-          </article>
-          <article class="step-card">
-            <span class="step-number">03</span>
-            <div class="explain-card" aria-hidden="true">
-              <span data-i18n="m024">✓ CORRECT!</span>
-              <strong data-i18n="m025">take the subway</strong>
-              <em data-i18n="m026">tomar el metro</em>
-              <p data-i18n="m027">She takes the subway to work.</p>
-            </div>
-            <h3 data-i18n="m028">Entiende el significado</h3>
-            <p data-i18n="m029">Consulta la respuesta, el significado y un ejemplo. Guarda cualquier frase para repasarla luego.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="feature-band section" id="features" aria-labelledby="features-title">
-        <div class="section-heading left">
-          <p class="eyebrow" data-i18n="m030">BUILT FOR REAL PROGRESS</p>
-          <h2 id="features-title" data-i18n="m031">Una forma sencilla de aprender<br />a la que vuelves.</h2>
-        </div>
-        <div class="feature-list">
-          <article><span>▶</span><div><h3 data-i18n="m032">El significado, en vídeo</h3><p data-i18n="m033">Mira la escena y la acción en lugar de apoyarte en una traducción.</p></div></article>
-          <article><span>⌁</span><div><h3 data-i18n="m034">Avanza a tu nivel</h3><p data-i18n="m035">Rutas de principiante, intermedio y avanzado, tema a tema.</p></div></article>
-          <article><span>◎</span><div><h3 data-i18n="m036">Mantén el hábito</h3><p data-i18n="m037">XP, rachas y metas diarias convierten los pequeños logros en algo de cada día.</p></div></article>
-          <article><span>♡</span><div><h3 data-i18n="m038">Guarda y repasa</h3><p data-i18n="m039">Guarda una frase con un toque y vuelve a las que se te siguen escapando.</p></div></article>
-        </div>
-      </section>
-
-      <section class="inside section" id="inside" aria-labelledby="inside-title">
-        <div class="section-heading">
-          <p class="eyebrow" data-i18n="m040">INSIDE THE APP</p>
-          <h2 id="inside-title" data-i18n="m041">Tu siguiente paso, a tu ritmo.</h2>
-          <p data-i18n="m042">Elige el tema de hoy en tu ruta de aprendizaje, avanza por los cuestionarios en vídeo y mira cómo se acumula el progreso.</p>
-        </div>
-        <div class="screens">
-          <figure>
-            <div class="phone screen-phone"><img src="../assets/shot-path.png" alt="La ruta de aprendizaje de LangReel, con sus temas" loading="lazy" /></div>
-            <figcaption><strong data-i18n="m066">Sigue la ruta</strong><span data-i18n="m067">Mejora tema a tema</span></figcaption>
-          </figure>
-          <figure class="screens-main">
-            <div class="phone screen-phone"><img src="../assets/shot-quiz.png" alt="Respondiendo al cuestionario de orden de palabras en LangReel" loading="lazy" /></div>
-            <figcaption><strong data-i18n="m073">Responde el cuestionario</strong><span data-i18n="m074">Ordena las palabras justo después de ver el vídeo</span></figcaption>
-          </figure>
-          <figure>
-            <div class="phone screen-phone mock-review">
-              <div class="review-head"><small data-i18n="m043">REVIEW</small><strong data-i18n="m044">Frases guardadas</strong><span data-i18n="m045">48 frases</span></div>
-              <div class="review-item"><b data-i18n="m046">order coffee</b><span data-i18n="m047">pedir un café</span><i>▶</i></div>
-              <div class="review-item"><b data-i18n="m048">take the subway</b><span data-i18n="m049">tomar el metro</span><i>▶</i></div>
-              <div class="review-item"><b data-i18n="m050">wash the dishes</b><span data-i18n="m051">lavar los platos</span><i>▶</i></div>
-              <div class="review-streak">🔥 <strong>7</strong><span data-i18n="m052">días seguidos</span></div>
-            </div>
-            <figcaption><strong data-i18n="m068">Repasa más tarde</strong><span data-i18n="m069">Vuelve a lo que guardaste, tantas veces como quieras</span></figcaption>
-          </figure>
-        </div>
+        <div class="guide-path"><img src="../assets/shot-path.png" alt="La ruta de aprendizaje de LangReel, con sus temas" loading="lazy" /></div>
       </section>
 
       <section class="languages section">
         <div>
-          <p class="eyebrow" data-i18n="m053">LEARN YOUR WAY</p>
-          <h2 data-i18n="m054">Cinco idiomas para aprender,<br />una sola app.</h2>
+          <h2 data-i18n="guideLanguages">Idiomas que puedes aprender</h2>
         </div>
         <div class="language-grid" aria-label="Idiomas que puedes aprender">
           <span>🇺🇸<b>English</b></span>
@@ -182,15 +102,13 @@
           <span>🇰🇷<b>한국어</b></span>
           <span>🇪🇸<b>Español</b></span>
         </div>
-        <p data-i18n="m055">Idiomas de la app: Español, English, 日本語, Français, 한국어, 简体中文, العربية, Português (Brasil)</p>
+
       </section>
 
 
-      <section class="cta section">
+      <section class="cta section" id="download">
         <img src="../assets/koto.png" alt="" loading="lazy" />
-        <p class="eyebrow" data-i18n="m061">READY WHEN YOU ARE</p>
-        <h2 data-i18n="m062">Cuatro segundos hoy,<br />tus palabras mañana.</h2>
-        <p data-i18n="m063">De mirar a hablar, con LangReel.</p>
+        <h2 data-i18n="demoDownload">Descargar la app</h2>
         <div class="actions cta-actions">
           <a class="button appstore" href="https://apps.apple.com/app/id6782522465" target="_blank" rel="noopener">
             <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
@@ -213,6 +131,7 @@
           <a href="./terms.html">Términos de uso</a>
           <a href="./account-deletion.html">Eliminar cuenta</a>
           <a href="mailto:engdojo0306@gmail.com">Contacto</a>
+          <a href="https://www.instagram.com/langreel.app/">Instagram</a>
         </nav><div class="lang-toggle" role="group" aria-label="Language"><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><span class="active" lang="es">Español</span><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div>
       </div>
       <p class="footer-copy">© <span id="year">2026</span> Engdojo. Todos los derechos reservados.</p>
