@@ -313,122 +313,22 @@ a.link-button:active { transform: translateY(2px); }
   .actions { align-items: center; }
 }
 
-.hero {
-  grid-template-areas: "copy lesson" "install lesson";
-  grid-template-rows: 1fr 1fr;
-  row-gap: 16px;
-}
-.hero-copy { grid-area: copy; align-self: end; }
-.hero .lead { margin: 20px 0 0; max-width: 32em; line-height: 1.65; }
-.lesson-demo {
-  grid-area: lesson;
-  justify-self: center;
-  width: min(100%, 360px);
-  overflow: hidden;
-  border: 6px solid #302a28;
-  border-radius: 32px;
-  background: #fff;
-  box-shadow: var(--shadow);
-}
-.lesson-demo [hidden] { display: none; }
-.lesson-scene {
-  position: relative;
-  aspect-ratio: 4 / 5;
-  background: #62442e;
-}
-.lesson-scene img, .lesson-scene video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 38%;
-}
-.lesson-start {
-  position: absolute;
-  inset-inline: 16px;
-  bottom: 16px;
-  border: 0;
-  border-radius: 14px;
-  padding: 14px;
-  background: #fff5dc;
-  color: #36271c;
-  box-shadow: 0 3px 12px #26160540;
-  font: inherit;
-  font-weight: 800;
-  cursor: pointer;
-}
-.lesson-start span:first-child { margin-inline-end: 6px; }
-.lesson-start:hover { background: #ffebbd; }
-.lesson-panel { padding: 16px; }
-.lesson-panel h2 { font-size: 1.06rem; margin: 0 0 10px; line-height: 1.45; letter-spacing: normal; }
-.lesson-choices { display: grid; gap: 6px; }
-.lesson-choices button, .lesson-stores a {
-  min-height: 44px;
-  padding: 8px 14px;
-  border: 1px solid #dcc9b7;
-  border-radius: 12px;
-  background: #fffaf4;
-  color: var(--ink);
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-.lesson-choices button:hover { border-color: #9c632d; background: #fff2df; }
-.lesson-answer { display: block; color: #256449; font-size: 1.3rem; }
-.lesson-meaning { margin: 0; }
-.lesson-result h3 { margin: 14px 0 7px; font-size: 1rem; }
-.lesson-stores { display: flex; flex-wrap: wrap; gap: 6px; }
-.lesson-stores a { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
-.lesson-stores .preferred { background: var(--ink); color: white; border-color: var(--ink); }
-.lesson-retry {
-  background: transparent; border: 0; padding: 10px 0;
-  color: #644a39; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: .2em;
-}
-.lesson-demo:has(.lesson-panel:not([hidden])) .lesson-scene { aspect-ratio: 4 / 3; }
-.lesson-demo :focus-visible { outline: 3px solid #216785; outline-offset: 2px; }
-.lesson-panel h2:focus { outline: none; }
-@media (max-width: 820px) {
-  .hero {
-    grid-template-areas: "copy" "lesson" "install";
-    grid-template-rows: auto;
-    min-height: auto;
-    gap: 16px;
-    padding-block: 24px 38px;
-  }
-  .hero h1 { font-size: clamp(32px, 7vw, 48px); line-height: 1.16; }
-  .hero .lead { margin: 10px auto 0; }
-  .lesson-demo { width: min(100%, 320px); }
-  .lesson-scene { aspect-ratio: 1; }
-  .lesson-demo:has(.lesson-panel:not([hidden])) .lesson-scene { aspect-ratio: 3 / 2; }
-}
-
-.hero-stores { grid-area: install; align-self: start; display: flex; flex-wrap: wrap; gap: 10px; }
-.hero-stores a { padding: 13px 21px; border-radius: 14px; background: var(--ink); color: white; font-weight: 700; text-decoration: none; }
-.hero-stores a:hover, .hero-stores a:focus-visible { background: #574734; }
-.hero h1 span { color: #a6542b; }
-.first-lesson { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(28px, 6vw, 90px); align-items: center; }
-.guide-copy h2 { margin: 0; font-size: clamp(32px, 4vw, 52px); line-height: 1.15; }
-.lesson-guide { margin: 28px 0 0; padding: 0; list-style: none; counter-reset: guide; }
-.lesson-guide li { position: relative; counter-increment: guide; padding: 20px 0; padding-inline-start: 58px; border-top: 1px solid var(--line); }
-.lesson-guide li::before { content: counter(guide); position: absolute; inset-inline-start: 0; top: 20px; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #f5e1cf; color: #783d22; font-weight: 800; }
-.lesson-guide h3 { margin: 0 0 6px; font-size: 1.18rem; }
-.lesson-guide p { margin: 0; max-width: 48ch; color: #595a63; line-height: 1.65; }
-.guide-path { display: grid; place-items: center; background: #f2e8da; border-radius: 28px; padding: 24px; }
-.guide-path img { width: min(100%, 216px); height: auto; border-radius: 22px; box-shadow: var(--shadow); }
-#how, #inside, #features { scroll-margin-top: 82px; }
-@media (max-width: 820px) {
-  .hero-stores { justify-content: center; }
-  .first-lesson { grid-template-columns: 1fr; }
-  .guide-path img { width: min(100%, 190px); }
-}
-
-.lesson-skip { width: 100%; padding: 14px; color: var(--ink); border: 0; background: #fff5dc; font: inherit; font-weight: 700; cursor: pointer; }
-.cta h2 + .cta-actions { margin-top: 24px; }
-.cta img { pointer-events: none; }
-@media (max-width: 820px) {
-  .nav-links a[href="#how"] { display: inline; }
-}
-@media (max-width: 520px) {
-  .nav-links a[href="#how"] { display: none; }
+.store-header { flex-wrap: wrap; gap: 8px 18px; }
+.store-links { display: flex; margin-inline-start: auto; gap: 8px; }
+.store-links a { display: inline-flex; align-items: center; min-height: 44px; border-radius: 12px; padding: 0 16px; background: var(--ink); color: white; font-size: .88rem; font-weight: 700; text-decoration: none; }
+.store-links a:hover { background: #51463f; }
+.store-showcase { max-width: 1016px; padding: clamp(18px, 3.5vw, 48px) 24px 0; margin: auto; }
+.store-gallery { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(12px, 2vw, 22px); }
+.store-gallery img { display: block; width: 100%; height: auto; border-radius: 16px; }
+.store-gallery:focus-visible { outline: 3px solid #765238; outline-offset: -3px; }
+.store-sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.store-showcase + .site-footer { margin-top: clamp(24px, 5vw, 64px); }
+@media (max-width: 640px) {
+  .store-header { display: grid; grid-template-columns: 1fr auto; gap: 10px; }
+  .store-header .lang-menu { grid-column: 2; grid-row: 1; }
+  .store-links { grid-column: 1 / -1; grid-row: 2; margin: 0; }
+  .store-links a { flex: 1; justify-content: center; }
+  .store-showcase { padding: 16px 0 0; }
+  .store-gallery { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 16px 8px; scroll-padding-inline: 16px; }
+  .store-gallery li { flex: 0 0 min(76%, 300px); scroll-snap-align: start; }
 }

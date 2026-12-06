@@ -27,98 +27,29 @@
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
-    <header class="site-nav">
+    <header class="site-nav store-header">
       <a class="nav-brand" href="./" aria-label="LangReel 홈">
         <img src="../assets/app-icon.png" alt="" width="38" height="38" />
         <span>LangReel</span>
       </a>
-      <nav class="nav-links" aria-label="주요 내비게이션">
-        <a href="#how">사용 방법</a>
-        <a href="./support.html">지원</a>
-      </nav><details class="lang-menu"><summary aria-label="Language"><span lang="ko">한국어</span></summary><div><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div></details>
+      <nav class="store-links" id="download" aria-label="앱 다운로드">
+        <a href="https://apps.apple.com/app/id6782522465">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
+      </nav>
+      <details class="lang-menu"><summary aria-label="Language"><span lang="ko">한국어</span></summary><div><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../fr/" hreflang="fr" lang="fr">Français</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div></details>
     </header>
 
-    <main>
-      <section class="hero" aria-labelledby="demo-title">
-        <div class="hero-copy">
-          <h1 id="demo-title" data-i18n="m000">짧은 영상으로 배우는 <span>일상 표현</span></h1>
-          <p class="lead" data-i18n="m002">카페 영상을 보고 장면에 어울리는 영어 표현을 골라 보세요.</p>
-        </div>
-        <div class="lesson-demo" id="cafe-lesson">
-          <div class="lesson-scene">
-            <img src="../assets/order-coffee.jpg" width="360" height="627" alt="카페 카운터에서 손님이 음료를 가리키는 장면" />
-            <video hidden muted playsinline controls preload="none" src="../assets/cafe-lesson.mp4" aria-label="카페 카운터에서 손님이 음료를 가리키는 장면"></video>
-            <button class="lesson-start" type="button" hidden><span aria-hidden="true">▶</span> <span data-i18n="demoStart">한 문제 풀어 보기</span></button>
-          </div>
-          <button type="button" class="lesson-skip" data-i18n="demoShowChoices" hidden>선택지 보기</button>
-          <div class="lesson-panel" hidden>
-            <div class="lesson-question">
-              <h2 tabindex="-1" data-i18n="m007">어떤 표현이 어울릴까요?</h2>
-              <div class="lesson-choices" dir="ltr">
-                <button type="button" data-i18n="m010">Make coffee</button>
-                <button type="button" data-correct data-i18n="m009">Order a coffee</button>
-                <button type="button" data-i18n="m011">Drink coffee</button>
-              </div>
-            </div>
-            <div class="lesson-result" hidden>
-              <h2 tabindex="-1"><span data-response="correct" hidden data-i18n="demoYes">정답이에요!</span><span data-response="incorrect" hidden data-i18n="demoNo">이 장면에서는 이렇게 말해요.</span></h2>
-              <strong class="lesson-answer" dir="ltr" data-i18n="m009">Order a coffee</strong>
-              <p class="lesson-meaning" data-i18n="m008">커피를 주문하다</p>
-              <h3 data-i18n="demoNext">앱에서 다음 문제 풀기</h3>
-              <div class="lesson-stores">
-                <a data-store="ios" href="https://apps.apple.com/app/id6782522465">App Store</a>
-                <a data-store="android" href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
-              </div>
-              <button type="button" class="lesson-retry" data-i18n="demoAgain">다시 풀어 보기</button>
-            </div>
-          </div>
-        </div>
-        <div class="hero-stores">
-          <a href="https://apps.apple.com/app/id6782522465">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
-        </div>
-      </section>
-
-      <section class="section first-lesson" id="how" aria-labelledby="how-title">
-        <div class="guide-copy" id="inside">
-          <h2 id="how-title" data-i18n="guideTitle">첫 레슨 시작하기</h2>
-          <ol class="lesson-guide">
-            <li><h3 data-i18n="guideSetup">언어와 레벨 고르기</h3><p data-i18n="guideSetupText">설명을 읽을 언어와 배우고 싶은 언어를 고른 뒤, 나에게 맞는 레벨을 선택하세요.</p></li>
-            <li id="features"><h3 data-i18n="guidePractice">표현이나 단어 연습하기</h3><p data-i18n="guidePracticeText">홈에서 코스를 고르세요. 표현 코스에서는 영상을 보고 퀴즈를 풀고, 단어 코스에서는 그림으로 단어를 익혀요.</p></li>
-            <li><h3 data-i18n="guideReview">기억하고 싶은 표현 저장하기</h3><p data-i18n="guideReviewText">복습 화면에서 저장한 표현과 단어를 다시 연습할 수 있어요.</p></li>
-          </ol>
-        </div>
-        <div class="guide-path"><img src="../assets/shot-path.png" alt="주제가 나열된 LangReel 학습 경로" loading="lazy" /></div>
-      </section>
-
-      <section class="languages section">
-        <div>
-          <h2 data-i18n="guideLanguages">배울 수 있는 언어</h2>
-        </div>
-        <div class="language-grid" aria-label="학습할 수 있는 언어">
-          <span>🇺🇸<b>English</b></span>
-          <span>🇯🇵<b>日本語</b></span>
-          <span>🇫🇷<b>Français</b></span>
-          <span>🇰🇷<b>한국어</b></span>
-          <span>🇪🇸<b>Español</b></span>
-        </div>
-
-      </section>
-
-
-      <section class="cta section" id="download">
-        <img src="../assets/koto.png" alt="" loading="lazy" />
-        <h2 data-i18n="demoDownload">앱 다운로드</h2>
-        <div class="actions cta-actions">
-          <a class="button appstore" href="https://apps.apple.com/app/id6782522465" target="_blank" rel="noopener">
-            <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-            <span><small>Download on the</small>App Store</span>
-          </a>
-          <a class="button appstore" href="https://play.google.com/store/apps/details?id=com.langreel.app" target="_blank" rel="noopener">
-            <svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-88.2-51.1-65.5 65.6 65.5 65.5 90-51.1c26.9-21.3 26.9-56.6-1.8-28.9zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-            <span><small data-i18n="m071">다운로드</small>Google Play</span>
-          </a>
-        </div>
+    <main class="store-showcase" id="how">
+      <section id="inside" aria-labelledby="store-title">
+        <h1 class="store-sr-only" id="store-title" data-i18n="storeGallery">LangReel 앱 화면</h1>
+        <ol class="store-gallery" id="features" tabindex="0" aria-labelledby="store-title">
+          <li><img src="../assets/store/ko/video.webp" alt="주스를 따르는 장면처럼 짧은 영상으로 표현을 배워요." width="600" height="1300" fetchpriority="high" /></li>
+          <li><img src="../assets/store/ko/watch-and-guess.webp" alt="영상을 보고 답을 고른 뒤 정답을 확인해요." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/ko/daily-phrases.webp" alt="속삭이기, 뛰어넘기, 촛불 끄기 같은 일상 속 동작을 배워요." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/ko/level.webp" alt="학습 언어를 선택하고 내 수준에 맞는 코스를 따라가요." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/ko/review.webp" alt="하트를 눌러 표현을 저장하고 복습 화면에서 다시 봐요." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/ko/languages.webp" alt="영어, 일본어, 스페인어, 한국어, 프랑스어 중 배울 언어를 골라요." width="600" height="1300" loading="lazy" /></li>
+        </ol>
       </section>
     </main>
 

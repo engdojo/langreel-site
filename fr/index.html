@@ -27,98 +27,29 @@
     <link rel="stylesheet" href="../styles.css" />
   </head>
   <body>
-    <header class="site-nav">
+    <header class="site-nav store-header">
       <a class="nav-brand" href="./" aria-label="Accueil LangReel">
         <img src="../assets/app-icon.png" alt="" width="38" height="38" />
         <span>LangReel</span>
       </a>
-      <nav class="nav-links" aria-label="Navigation principale">
-        <a href="#how">Comment ça marche</a>
-        <a href="./support.html">Assistance</a>
-      </nav><details class="lang-menu"><summary aria-label="Language"><span lang="fr">Français</span></summary><div><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div></details>
+      <nav class="store-links" id="download" aria-label="Télécharger l’appli">
+        <a href="https://apps.apple.com/app/id6782522465">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
+      </nav>
+      <details class="lang-menu"><summary aria-label="Language"><span lang="fr">Français</span></summary><div><a href="../ar/" hreflang="ar" lang="ar">العربية</a><a href="../" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><a href="../ja/" hreflang="ja" lang="ja">日本語</a><a href="../ko/" hreflang="ko" lang="ko">한국어</a><a href="../pt/" hreflang="pt" lang="pt">Português (Brasil)</a><a href="../zh/" hreflang="zh" lang="zh">简体中文</a></div></details>
     </header>
 
-    <main>
-      <section class="hero" aria-labelledby="demo-title">
-        <div class="hero-copy">
-          <h1 id="demo-title" data-i18n="m000">Apprenez les expressions du quotidien <span>en vidéo.</span></h1>
-          <p class="lead" data-i18n="m002">Regardez la scène au café, puis choisissez la phrase en anglais qui lui correspond.</p>
-        </div>
-        <div class="lesson-demo" id="cafe-lesson">
-          <div class="lesson-scene">
-            <img src="../assets/order-coffee.jpg" width="360" height="627" alt="Une cliente montre une boisson au comptoir du café" />
-            <video hidden muted playsinline controls preload="none" src="../assets/cafe-lesson.mp4" aria-label="Une cliente montre une boisson au comptoir du café"></video>
-            <button class="lesson-start" type="button" hidden><span aria-hidden="true">▶</span> <span data-i18n="demoStart">Essayer une question</span></button>
-          </div>
-          <button type="button" class="lesson-skip" data-i18n="demoShowChoices" hidden>Voir les choix</button>
-          <div class="lesson-panel" hidden>
-            <div class="lesson-question">
-              <h2 tabindex="-1" data-i18n="m007">Quelle expression correspond à la scène ?</h2>
-              <div class="lesson-choices" dir="ltr">
-                <button type="button" data-i18n="m010">Make coffee</button>
-                <button type="button" data-correct data-i18n="m009">Order a coffee</button>
-                <button type="button" data-i18n="m011">Drink coffee</button>
-              </div>
-            </div>
-            <div class="lesson-result" hidden>
-              <h2 tabindex="-1"><span data-response="correct" hidden data-i18n="demoYes">Bonne réponse !</span><span data-response="incorrect" hidden data-i18n="demoNo">Voici l’expression qui correspond à la scène.</span></h2>
-              <strong class="lesson-answer" dir="ltr" data-i18n="m009">Order a coffee</strong>
-              <p class="lesson-meaning" data-i18n="m008">Commander un café</p>
-              <h3 data-i18n="demoNext">Continuez dans l’appli</h3>
-              <div class="lesson-stores">
-                <a data-store="ios" href="https://apps.apple.com/app/id6782522465">App Store</a>
-                <a data-store="android" href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
-              </div>
-              <button type="button" class="lesson-retry" data-i18n="demoAgain">Réessayer</button>
-            </div>
-          </div>
-        </div>
-        <div class="hero-stores">
-          <a href="https://apps.apple.com/app/id6782522465">App Store</a>
-          <a href="https://play.google.com/store/apps/details?id=com.langreel.app">Google Play</a>
-        </div>
-      </section>
-
-      <section class="section first-lesson" id="how" aria-labelledby="how-title">
-        <div class="guide-copy" id="inside">
-          <h2 id="how-title" data-i18n="guideTitle">Votre première leçon</h2>
-          <ol class="lesson-guide">
-            <li><h3 data-i18n="guideSetup">Choisissez vos langues et votre niveau</h3><p data-i18n="guideSetupText">Sélectionnez la langue des explications, celle que vous souhaitez apprendre et votre niveau de départ.</p></li>
-            <li id="features"><h3 data-i18n="guidePractice">Entraînez-vous avec des phrases ou des mots</h3><p data-i18n="guidePracticeText">Sur l’écran d’accueil, choisissez un parcours. Pour les phrases, regardez une scène et répondez à une question. Pour le vocabulaire, apprenez les mots en images.</p></li>
-            <li><h3 data-i18n="guideReview">Enregistrez ce que vous voulez retenir</h3><p data-i18n="guideReviewText">Retrouvez les phrases et les mots enregistrés dans la rubrique de révision.</p></li>
-          </ol>
-        </div>
-        <div class="guide-path"><img src="../assets/shot-path.png" alt="Le parcours d’apprentissage LangReel et ses thèmes" loading="lazy" /></div>
-      </section>
-
-      <section class="languages section">
-        <div>
-          <h2 data-i18n="guideLanguages">Les langues à apprendre</h2>
-        </div>
-        <div class="language-grid" aria-label="Langues que vous pouvez apprendre">
-          <span>🇺🇸<b>English</b></span>
-          <span>🇯🇵<b>日本語</b></span>
-          <span>🇫🇷<b>Français</b></span>
-          <span>🇰🇷<b>한국어</b></span>
-          <span>🇪🇸<b>Español</b></span>
-        </div>
-
-      </section>
-
-
-      <section class="cta section" id="download">
-        <img src="../assets/koto.png" alt="" loading="lazy" />
-        <h2 data-i18n="demoDownload">Télécharger l’appli</h2>
-        <div class="actions cta-actions">
-          <a class="button appstore" href="https://apps.apple.com/app/id6782522465" target="_blank" rel="noopener">
-            <svg viewBox="0 0 384 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-            <span><small>Download on the</small>App Store</span>
-          </a>
-          <a class="button appstore" href="https://play.google.com/store/apps/details?id=com.langreel.app" target="_blank" rel="noopener">
-            <svg viewBox="0 0 512 512" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-88.2-51.1-65.5 65.6 65.5 65.5 90-51.1c26.9-21.3 26.9-56.6-1.8-28.9zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-            <span><small data-i18n="m071">Disponible sur</small>Google Play</span>
-          </a>
-        </div>
+    <main class="store-showcase" id="how">
+      <section id="inside" aria-labelledby="store-title">
+        <h1 class="store-sr-only" id="store-title" data-i18n="storeGallery">Captures d’écran de LangReel</h1>
+        <ol class="store-gallery" id="features" tabindex="0" aria-labelledby="store-title">
+          <li><img src="../assets/store/fr/video.webp" alt="Apprenez avec de courtes vidéos, comme cette scène où une personne sert du jus de fruits." width="600" height="1300" fetchpriority="high" /></li>
+          <li><img src="../assets/store/fr/watch-and-guess.webp" alt="Regardez la vidéo, choisissez une réponse et vérifiez-la." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/fr/daily-phrases.webp" alt="Des scènes du quotidien pour apprendre à dire chuchoter, sauter par-dessus un obstacle et souffler des bougies." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/fr/level.webp" alt="Choisissez une langue et suivez un parcours adapté à votre niveau." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/fr/review.webp" alt="Touchez le cœur pour enregistrer une expression et la retrouver dans vos révisions." width="600" height="1300" loading="lazy" /></li>
+          <li><img src="../assets/store/fr/languages.webp" alt="Choisissez entre l’anglais, le japonais, l’espagnol, le coréen et le français." width="600" height="1300" loading="lazy" /></li>
+        </ol>
       </section>
     </main>
 
